@@ -5,7 +5,7 @@ esphome:
 esp32:
   board: esp32-c6-devkitc-1
   framework:
-    type: arduino
+    type: esp-idf
 
 logger:
 
@@ -67,25 +67,25 @@ switch:
     name: "Relay 1"
     pin: GPIO10
     id: relay1
-    restore_mode: OFF
+    restore_mode: ALWAYS_OFF
 
   - platform: gpio
     name: "Relay 2"
     pin: GPIO11
     id: relay2
-    restore_mode: OFF
+    restore_mode: ALWAYS_OFF
 
   - platform: gpio
     name: "Relay 3"
     pin: GPIO22
     id: relay3
-    restore_mode: OFF
+    restore_mode: ALWAYS_OFF
 
   - platform: gpio
     name: "Relay 4"
     pin: GPIO23
     id: relay4
-    restore_mode: OFF
+    restore_mode: ALWAYS_OFF
 
 
 # ---- User LED (ACTIVE LOW) ----
